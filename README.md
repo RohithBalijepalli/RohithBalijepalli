@@ -95,7 +95,7 @@
 ## 📫 Connect With Me
 
 * 🌐 Portfolio: https://rohithbalijepalli.com/
-* 💼 LinkedIn: (Add your LinkedIn here)
+* 💼 LinkedIn: www.linkedin.com/in/rohit-balijepalli
 
 ---
 
