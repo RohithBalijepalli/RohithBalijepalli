@@ -1,16 +1,104 @@
-## Hi there 👋
+# 👋 Hi, I'm Rohith Balijepalli
 
-<!--
-**RohithBalijepalli/RohithBalijepalli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Software Engineer | DevOps Engineer | Cloud Enthusiast
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💡 About Me
+
+* 💼 Software Engineer working in Banking (APIs + Cloud + DevOps)
+* ☁️ Strong focus on AWS, Terraform, and containerized systems
+* 🛠️ Building scalable backend systems using .NET & Java
+* 📈 Passionate about improving developer productivity through automation
+* 🔐 Experienced in secure cloud architectures and CI/CD pipelines
+
+---
+
+## 🧠 What I Work On
+
+* Designing and building **REST APIs using .NET**
+* Creating **CI/CD pipelines using Jenkins & GitLab**
+* Managing infrastructure using **Terraform (IaC)**
+* Deploying microservices on **AWS ECS Fargate**
+* Implementing **secure networking (NLB, API Gateway, VPC Link)**
+* Handling **Secrets Manager, IAM roles, and CloudWatch monitoring**
+
+---
+
+## ⚙️ Tech Stack
+
+### 🚀 Languages
+
+* C# (.NET)
+* Java
+* Python
+
+### ☁️ Cloud & DevOps
+
+* AWS (ECS, ECR, Lambda, API Gateway, CloudWatch, IAM, S3)
+* Terraform
+* Jenkins
+* GitLab CI/CD
+* Docker
+
+### 🏗️ Architecture
+
+* Microservices
+* REST APIs
+* Infrastructure as Code (IaC)
+* Secure Cloud Design
+
+---
+
+## 🔥 Key Projects
+
+### 🧪 JMeter Lambda Automation
+
+* Built a **Java-based AWS Lambda** to run performance tests
+* Automatically stores reports in **S3 / CloudWatch fallback**
+* Configurable load testing (threads, loops)
+
+---
+
+### 🏦 Banking API Platform (.NET)
+
+* Developed **secure, layered APIs** (Domain, Application, Infrastructure)
+* Integrated **JWT authentication + API Gateway**
+* Deployed via **containerized ECS services**
+
+---
+
+### ⚙️ DevOps Automation & Terraform
+
+* Built reusable **Terraform modules for ECS, ECR, networking**
+* Implemented **immutable Docker image tagging strategy**
+* Designed CI/CD pipelines for automated deployments
+
+---
+
+### 🔐 TLS Termination with NGINX Sidecar (POC)
+
+* Implemented **end-to-end TLS encryption in ECS Fargate**
+* Used **NGINX sidecar for SSL termination**
+* Integrated **AWS Secrets Manager for certificate injection**
+
+---
+
+## 📊 What I'm Learning
+
+* AWS Solutions Architect Professional
+* Advanced Cloud Security & Networking
+* AI for DevOps (automation + RCA analysis)
+
+---
+
+## 📫 Connect With Me
+
+* 🌐 Portfolio: https://rohithbalijepalli.com/
+* 💼 LinkedIn: (Add your LinkedIn here)
+
+---
+
+## ⚡ Fun Fact
+
+I treat the gym like meditation and debugging infrastructure like solving puzzles.
